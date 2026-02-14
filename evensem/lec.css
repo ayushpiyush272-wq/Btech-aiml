@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    font-family: Alfa slab one ;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:black;
+    color: aliceblue;
+    padding: 1rem 2rem;
+}
+.header div {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.header div a{
+    color:white;
+    text-decoration: none;
+    padding-right: 20px;
+}
+.main-section{
+    background-image: url("https://images.unsplash.com/photo-1758270705518-b61b40527e76?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.overlay{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: rgb(250, 248, 248);
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.overlay h1{
+    font-size: 4rem;
+    margin-bottom: 1rem;
+
+}
+.overlay h2{
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+.overlay button{
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    background-color: rgb(35, 27, 27);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.cards-section{
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 1rem;
+    
+}
+.left{
+    margin: 1rem;
+    background-color: rgb(159, 235, 29);
+    padding: 1rem;
+}
+.left ul li{
+    list-style: none;
+    padding: 1rem 2rem;
+    height: 20px;
+}
+.right{
+    margin: 1rem;
+    padding: 2rem;
+}
+.project-card{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.project-cards div{
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;;
+    padding: 1rem 2rem ;
+    border-radius: 10px;
+}
+@media screen and (max-width:768px){
+    .header div a{
+        display: none;
+    }
+    .cards-section{
+        grid-template-columns: 1fr;
+    }
+}
