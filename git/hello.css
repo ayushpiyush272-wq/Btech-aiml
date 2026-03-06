@@ -1,0 +1,16 @@
+
+header{
+background-color: blanchedalmond;
+color: whitesmoke;
+
+}
+footer{
+    background-color: black;
+    color: white;
+}
+
+p{
+    color: red;
+    background-color: blanchedalmond;
+    font-size: 20px;
+}
